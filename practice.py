@@ -1,5 +1,5 @@
-name="Peppa"
-if name=="Peppa":
-    print("You are Peppa Pig!")
+age=9
+if age>2:
+    print("You are old")
 else:
-    print("No one cares about you")
+    print("you are a bannana")
